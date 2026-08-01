@@ -31,7 +31,7 @@ export default function HeroSection() {
       alignItems: 'center',
       overflow: 'hidden',
       background: theme.colors.lightBg,
-   
+
     },
     bg: {
       position: 'absolute',
@@ -210,13 +210,13 @@ export default function HeroSection() {
           >
             <motion.button
               style={{ ...btnPrimary, padding: '16px 40px', fontSize: '15px' }}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
               whileTap={{ scale: 0.97 }}
             >
               Book 1-on-1 Session <ArrowRight size={17} />
             </motion.button>
-           
+
           </motion.div>
 
           <motion.div

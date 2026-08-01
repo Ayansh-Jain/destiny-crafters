@@ -52,7 +52,7 @@ export default function AboutSection() {
     },
     img: {
       width: '100%',
-      aspectRatio:"1",
+      aspectRatio: "1",
       objectFit: 'cover',
       display: 'block',
     },
@@ -162,7 +162,7 @@ export default function AboutSection() {
   return (
     <section style={styles.section} id="consultant" aria-label="About the Consultants">
       <div style={styles.container}>
-        
+
         <div style={styles.sectionHeading}>
           <div style={{ ...styles.tag, margin: '0 auto 16px', display: 'block', width: 'fit-content' }}>Our Experts</div>
           <h2 style={{ ...sectionTitle, textAlign: 'center' }}>
@@ -204,7 +204,7 @@ export default function AboutSection() {
             <div className="mobile-center-btn">
               <motion.button
                 style={{ ...btnPrimary, marginTop: '32px', padding: '16px 40px', fontSize: '15px' }}
-                onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+                onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
                 whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
                 whileTap={{ scale: 0.97 }}
               >
@@ -248,7 +248,7 @@ export default function AboutSection() {
 
         {/* Second Coach */}
         <motion.div
-          style={{...styles.grid, marginBottom: '80px'}}
+          style={{ ...styles.grid, marginBottom: '80px' }}
           className="about-grid reverse-grid"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
@@ -290,7 +290,7 @@ export default function AboutSection() {
               As a specialized expert in the 45 Energy Fields (Devtas) of Vastu Purusha Mandala, she brings profound knowledge in diagnosing energy imbalances at a micro-level.
             </p>
             <p style={styles.bio}>
-              Her meticulous approach involves analyzing the subtle energies of a space and prescribing highly precise, non-destructive remedies that restore cosmic balance and unlock abundance. 
+              Her meticulous approach involves analyzing the subtle energies of a space and prescribing highly precise, non-destructive remedies that restore cosmic balance and unlock abundance.
             </p>
             <p style={styles.bio}>
               Together, our experts offer a comprehensive, holistic approach to transforming your spaces and elevating your success.
@@ -299,7 +299,7 @@ export default function AboutSection() {
             <div className="mobile-center-btn">
               <motion.button
                 style={{ ...btnPrimary, marginTop: '24px', padding: '16px 40px', fontSize: '15px' }}
-                onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+                onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
                 whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
                 whileTap={{ scale: 0.97 }}
               >
@@ -347,7 +347,7 @@ export default function AboutSection() {
           >
             <motion.button
               style={{ ...btnPrimary, padding: '16px 40px', fontSize: '15px' }}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
               whileTap={{ scale: 0.97 }}
             >

@@ -39,7 +39,7 @@ export default function WhyChooseUs() {
     },
     img: {
       width: '100%',
-      aspectRatio:"1",
+      aspectRatio: "1",
       objectFit: 'cover',
       display: 'block',
     },
@@ -187,7 +187,7 @@ export default function WhyChooseUs() {
           <div className="mobile-center-btn">
             <motion.button
               style={{ ...btnPrimary, marginTop: '40px', padding: '16px 40px', fontSize: '15px' }}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
               whileTap={{ scale: 0.97 }}
             >

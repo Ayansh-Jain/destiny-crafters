@@ -40,7 +40,7 @@ const services = [
     title: 'Name Numerology',
     subtitle: 'Unlock Your Vibrations',
     desc: 'Your name carries powerful vibrations. Find the most suitable spelling or business name to attract success and positive outcomes.',
-    benefits: ['Babies', 'Individuals', 'Business Names', 'Companies', 'Brand Name','Dates'],
+    benefits: ['Babies', 'Individuals', 'Business Names', 'Companies', 'Brand Name', 'Dates'],
     color: 'rgba(214, 123, 45, 0.06)',
     border: 'rgba(214, 123, 45, 0.15)',
   },
@@ -230,7 +230,7 @@ export default function ServicesSection() {
                 </div>
                 <motion.button
                   style={styles.cardBtn}
-                  onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+                  onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
                   whileHover={{ scale: 1.03, boxShadow: '0 8px 28px rgba(214, 123, 45, 0.5)' }}
                   whileTap={{ scale: 0.97 }}
                 >

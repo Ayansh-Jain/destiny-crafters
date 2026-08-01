@@ -84,7 +84,7 @@ export default function FloatingWidgets() {
           <div style={styles.sticky}>
             <motion.button
               style={styles.stickyBtn}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               initial={{ opacity: 0, x: -40, scale: 0.8 }}
               animate={{ opacity: 1, x: 0, scale: 1 }}
               exit={{ opacity: 0, x: -40, scale: 0.8 }}

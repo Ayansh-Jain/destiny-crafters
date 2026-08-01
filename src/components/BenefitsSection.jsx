@@ -239,7 +239,7 @@ export default function BenefitsSection() {
           <div style={{ textAlign: 'center' }}>
             <motion.button
               style={{ ...btnPrimary, padding: '16px 48px', fontSize: '15px' }}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               whileHover={{ scale: 1.06, boxShadow: '0 12px 40px rgba(214, 123, 45, 0.55)' }}
               whileTap={{ scale: 0.97 }}
             >

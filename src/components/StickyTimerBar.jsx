@@ -109,7 +109,7 @@ export default function StickyTimerBar() {
     <>
       <AnimatePresence>
         {isVisible && (
-          <motion.div 
+          <motion.div
             style={styles.bar}
             initial={{ y: 100 }}
             animate={{ y: 0 }}
@@ -121,15 +121,15 @@ export default function StickyTimerBar() {
               <div style={styles.message} className="timer-msg">
                 <span>⚡ <span style={styles.highlight}>Limited Time Offer:</span> Get 20% Off Your First Consultation!</span>
               </div>
-              
+
               <div style={styles.timerBox} className="timer-box">
                 <Timer size={16} />
                 {String(minutes).padStart(2, '0')}:{String(seconds).padStart(2, '0')}
               </div>
 
-              <motion.button 
+              <motion.button
                 style={styles.btn}
-                onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+                onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="timer-btn"

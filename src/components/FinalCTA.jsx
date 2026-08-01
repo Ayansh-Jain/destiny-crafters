@@ -126,7 +126,7 @@ export default function FinalCTA() {
           <div style={styles.btnGroup}>
             <motion.button
               style={{ ...btnPrimary, padding: '18px 52px', fontSize: '16px' }}
-              onClick={() => window.location.href = 'http://live.destinycrafters.com/book1on1'}
+              onClick={() => window.location.href = 'https://live.destinycrafters.com/book1on1'}
               whileHover={{ scale: 1.07, boxShadow: '0 16px 50px rgba(214, 123, 45, 0.65)' }}
               whileTap={{ scale: 0.97 }}
             >

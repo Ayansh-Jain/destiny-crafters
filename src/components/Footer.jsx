@@ -18,7 +18,7 @@ export default function Footer() {
       'About': '/#consultant',
       'Testimonials': '/#testimonials',
       'FAQs': '/#faq',
-      'Contact': 'http://live.destinycrafters.com/book1on1',
+      'Contact': 'https://live.destinycrafters.com/book1on1',
     }
     const href = map[label] || '/'
     if (href.startsWith('/#')) {
@@ -39,7 +39,7 @@ export default function Footer() {
       background: theme.colors.darkText,
       color: 'rgba(247, 242, 234, 0.8)',
       paddingTop: '80px',
-      paddingBottom:"120px"
+      paddingBottom: "120px"
     },
     container: {
       maxWidth: '1200px',
@@ -189,7 +189,7 @@ export default function Footer() {
             <p style={styles.tagline}>
               Helping individuals, families, and businesses create balanced spaces for a prosperous future through Vastu Consultation, Scientific Logo Analysis, Ramal Kundali, and Name Numerology.
             </p>
-         
+
           </div>
 
           {/* Quick Links */}
@@ -255,7 +255,7 @@ export default function Footer() {
           <div style={styles.legalLinks} className="legal-links">
             <Link to="/terms" style={styles.legalLink}>Terms & Conditions</Link>
             <Link to="/privacy" style={styles.legalLink}>Privacy Policy</Link>
-            <a href="http://live.destinycrafters.com/book1on1" style={{...styles.legalLink, textDecoration: 'none'}}>Contact Us</a>
+            <a href="https://live.destinycrafters.com/book1on1" style={{ ...styles.legalLink, textDecoration: 'none' }}>Contact Us</a>
           </div>
           <div style={styles.poweredBy}>
             Powered by{' '}
@@ -269,7 +269,7 @@ export default function Footer() {
             </a>
           </div>
         </div>
-        
+
         {/* Disclaimer */}
         <div style={{ marginTop: '24px', padding: '24px 0', borderTop: '1px solid rgba(214, 123, 45, 0.1)', textAlign: 'center', fontSize: '11px', color: 'rgba(247, 242, 234, 0.4)', lineHeight: '1.6' }}>
           This site is not a part of the Facebook website / Google Ads / Facebook Inc / Google Inc. Additionally, This site is NOT endorsed by Facebook / Google in any way. FACEBOOK is a trademark of FACEBOOK, Inc. Google Ads is a Trademark of Google Inc.

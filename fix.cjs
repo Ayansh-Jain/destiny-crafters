@@ -4,7 +4,7 @@ const path = require('path');
 const dir = path.join(__dirname, 'src', 'components');
 
 const replacements = [
-  { find: /navigate\('\/contact'\)/g, replace: "window.location.href = 'http://live.destinycrafters.com/book1on1'" },
+  { find: /navigate\('\/contact'\)/g, replace: "window.location.href = 'https://live.destinycrafters.com/book1on1'" },
   { find: /Book My Consultation/g, replace: 'Book 1-on-1 Session' },
   { find: /Book Your Consultation Now!/g, replace: 'Book 1-on-1 Session' },
   { find: /Book Your Consultation/g, replace: 'Book 1-on-1 Session' },

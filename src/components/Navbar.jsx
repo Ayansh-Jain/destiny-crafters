@@ -10,7 +10,7 @@ const navLinks = [
   { label: 'Benefits', href: '/#benefits' },
   { label: 'About', href: '/#about' },
   { label: 'FAQ', href: '/#faq' },
-  { label: 'Book 1-on-1', href: 'http://live.destinycrafters.com/book1on1' },
+  { label: 'Book 1-on-1', href: 'https://live.destinycrafters.com/book1on1' },
 ]
 
 export default function Navbar() {
